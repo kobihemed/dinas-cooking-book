@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מהמטבח באהבה — ספר המתכונים של סבתא דינה</title>
+  <meta name="description" content="ספר המתכונים הדיגיטלי של סבתא דינה — מהמטבח באהבה, לכבוד יום הולדת 80. כולל דפדוף אינטראקטיבי, תוכן עניינים וחיפוש מתכונים." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236e1815'/%3E%3Cpath d='M16 18h12a6 6 0 0 1 4 2 6 6 0 0 1 4-2h12v28H36a4 4 0 0 0-4 3 4 4 0 0 0-4-3H16z' fill='none' stroke='%23fdf5e4' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Hebrew Typography with graceful offline fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;600;700&family=Playpen+Sans+Hebrew:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- Top Navigation Header -->
+    <header class="top-header" role="banner">
+      <div class="header-brand">
+        <button
+          class="icon-btn toc-toggle-btn"
+          id="tocToggleBtn"
+          type="button"
+          aria-label="פתח או סגור תוכן עניינים"
+          aria-expanded="true"
+          title="תוכן עניינים"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="15" y2="18"></line>
+          </svg>
+          <span class="btn-label-desktop">תוכן עניינים</span>
+        </button>
+
+        <a href="#page=0" class="brand-link" id="brandHomeLink">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+          </span>
+          <div class="brand-text">
+            <h1 id="bookTitle">מהמטבח באהבה</h1>
+            <p id="bookSubtitle">ספר המתכונים של סבתא דינה</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Instant Search Bar -->
+      <div class="search-wrapper" id="searchWrapper" role="search">
+        <div class="search-input-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="חיפוש מתכון, מרכיב או מילה... (למשל: קציצות, תרד, סמבוסק, בהרט)"
+            autocomplete="off"
+            aria-label="חיפוש מתכון או טקסט בספר"
+            aria-controls="searchResultsPanel"
+            aria-expanded="false"
+          />
+          <button
+            type="button"
+            class="search-clear-btn"
+            id="searchClearBtn"
+            aria-label="נקה חיפוש"
+            hidden
+          >✕</button>
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        </div>
+
+        <div class="search-results-panel" id="searchResultsPanel" role="listbox" hidden>
+          <div class="search-results-header">
+            <span id="searchResultsCount">0 תוצאות</span>
+            <span class="search-hint">לחצו על תוצאה כדי לקפוץ למתכון</span>
+          </div>
+          <div class="search-results-list" id="searchResultsList"></div>
+        </div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <div class="view-mode-group" role="group" aria-label="מצב תצוגה">
+          <button type="button" class="mode-btn active" id="modeSplitBtn" data-mode="split" title="עמוד הספר לצד הטקסט המחולץ">
+            עמוד + טקסט
+          </button>
+          <button type="button" class="mode-btn" id="modeImageBtn" data-mode="image" title="תצוגת עמוד הספר במלואו">
+            עמוד מלא
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace: TOC Sidebar + Digital Book Stage -->
+    <div class="workspace-body">
+      <!-- Backdrop for mobile drawer -->
+      <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+      <!-- Table of Contents Sidebar -->
+      <aside class="toc-sidebar" id="tocSidebar" aria-label="תוכן עניינים">
+        <div class="toc-header">
+          <div>
+            <h2>תוכן עניינים</h2>
+            <p class="toc-stats" id="tocStats">טוען אינדקס...</p>
+          </div>
+          <button type="button" class="icon-btn toc-close-mobile" id="tocCloseMobile" aria-label="סגור תוכן עניינים">
+            ✕
+          </button>
+        </div>
+
+        <div class="toc-filter-box">
+          <input
+            type="text"
+            id="tocFilterInput"
+            placeholder="סינון מתכונים..."
+            aria-label="סינון תוכן עניינים"
+          />
+        </div>
+
+        <nav class="toc-list" id="tocList" aria-label="רשימת מתכונים"></nav>
+
+        <div class="toc-footer">
+          <span class="occasion-pill" id="occasionBadge">לכבוד יום הולדת 80</span>
+        </div>
+      </aside>
+
+      <!-- Open Digital Book Stage -->
+      <main class="book-stage" id="bookStage" tabindex="-1">
+        <!-- Active Search Highlight Banner -->
+        <div class="active-search-banner" id="activeSearchBanner" hidden>
+          <span>מציג הדגשות עבור: <strong id="activeSearchTerm"></strong></span>
+          <button type="button" class="banner-clear-btn" id="clearHighlightBtn">נקה הדגשה</button>
+        </div>
+
+        <!-- Book Spread Container -->
+        <div class="book-desk">
+          <!-- Previous Page Button (Right side in RTL) -->
+          <button
+            type="button"
+            class="turn-arrow turn-prev"
+            id="prevPageBtn"
+            aria-label="העמוד הקודם"
+            title="העמוד הקודם (חץ ימינה)"
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <span class="turn-arrow-text">הקודם</span>
+          </button>
+
+          <!-- The Open Book -->
+          <div class="open-book" id="openBook" data-mode="split">
+            <!-- 3D Flip Animation Overlay -->
+            <div class="page-flip-overlay" id="pageFlipOverlay" aria-hidden="true">
+              <div class="flip-sheet" id="flipSheet"></div>
+            </div>
+
+            <!-- Right Leaf (RTL First): Original Book Page Image -->
+            <section class="book-leaf book-leaf-image" aria-label="עמוד הספר המקורי">
+              <div class="leaf-top-bar">
+                <span class="leaf-badge" id="imagePageBadge">פתיחה</span>
+                <span class="leaf-section-name" id="imageSectionName">פתיחה והקדשה</span>
+                <button
+                  type="button"
+                  class="leaf-action-btn"
+                  id="zoomImageBtn"
+                  title="הגדל את עמוד הספר"
+                  aria-label="הגדל תמונת עמוד"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>הגדלה</span>
+                </button>
+              </div>
+
+              <div class="page-image-frame" id="pageImageFrame">
+                <img
+                  id="pageImage"
+                  src=""
+                  alt=""
+                  draggable="false"
+                />
+                <div class="page-curl-hint" aria-hidden="true">לחצו להגדלה</div>
+              </div>
+
+              <div class="leaf-bottom-bar">
+                <span class="page-filename" id="pageFileName">Page00.jpeg</span>
+                <span class="page-counter" id="pageCounter">עמוד 1 מתוך 3</span>
+              </div>
+            </section>
+
+            <!-- Center Spine Shadow -->
+            <div class="book-spine" aria-hidden="true"></div>
+
+            <!-- Left Leaf (RTL Second): Extracted Text & Indexed Recipes -->
+            <section class="book-leaf book-leaf-text" id="textLeaf" aria-label="הטקסט המחולץ מהעמוד">
+              <div class="leaf-top-bar">
+                <div class="text-mode-tabs" role="tablist" aria-label="תצוגת טקסט">
+                  <button
+                    type="button"
+                    class="text-tab active"
+                    id="tabStructured"
+                    role="tab"
+                    aria-selected="true"
+                    data-text-mode="structured"
+                  >מתכונים מסודרים</button>
+                  <button
+                    type="button"
+                    class="text-tab"
+                    id="tabRaw"
+                    role="tab"
+                    aria-selected="false"
+                    data-text-mode="raw"
+                  >טקסט מלא מהעמוד</button>
+                </div>
+
+                <button
+                  type="button"
+                  class="leaf-action-btn"
+                  id="printPageBtn"
+                  title="הדפס את המתכונים בעמוד זה"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                    <rect x="6" y="14" width="12" height="8"></rect>
+                  </svg>
+                  <span>הדפסה</span>
+                </button>
+              </div>
+
+              <div class="extracted-content" id="extractedContent">
+                <!-- Dynamically populated by app.js -->
+              </div>
+            </section>
+          </div>
+
+          <!-- Next Page Button (Left side in RTL) -->
+          <button
+            type="button"
+            class="turn-arrow turn-next"
+            id="nextPageBtn"
+            aria-label="העמוד הבא"
+            title="העמוד הבא (חץ שמאלה)"
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span class="turn-arrow-text">הבא</span>
+          </button>
+        </div>
+
+        <!-- Bottom Filmstrip Navigation Bar -->
+        <footer class="bottom-nav" aria-label="ניווט עמודים">
+          <div class="mobile-page-controls">
+            <button type="button" class="pill-btn" id="mobilePrevBtn">‹ הקודם</button>
+            <span class="mobile-page-indicator" id="mobilePageIndicator">1 / 3</span>
+            <button type="button" class="pill-btn" id="mobileNextBtn">הבא ›</button>
+          </div>
+
+          <div class="thumbnail-strip" id="thumbnailStrip" role="list" aria-label="דפדוף מהיר בין עמודי הספר"></div>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- High-Resolution Page Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="תצוגת עמוד מוגדלת" hidden>
+    <div class="lightbox-toolbar">
+      <div class="lightbox-title" id="lightboxTitle">פתיחה</div>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lbZoomOut" aria-label="הקטן" title="הקטן">−</button>
+        <span class="lb-zoom-label" id="lbZoomLabel">100%</span>
+        <button type="button" class="lb-btn" id="lbZoomIn" aria-label="הגדל" title="הגדל">+</button>
+        <button type="button" class="lb-btn" id="lbZoomReset" title="איפוס זום">התאם למסך</button>
+        <span class="lb-divider" aria-hidden="true"></span>
+        <button type="button" class="lb-btn" id="lbPrevBtn" title="עמוד קודם">‹ קודם</button>
+        <button type="button" class="lb-btn" id="lbNextBtn" title="עמוד הבא">הבא ›</button>
+        <button type="button" class="lb-btn lb-close" id="lbCloseBtn" aria-label="סגור" title="סגור (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-viewport" id="lightboxViewport">
+      <img id="lightboxImg" src="" alt="" draggable="false" />
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Book Data & Application Logic -->
+  <script src="data/book-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

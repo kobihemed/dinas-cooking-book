@@ -1,0 +1,476 @@
+{
+  "meta": {
+    "title": "מהמטבח באהבה",
+    "subtitle": "ספר המתכונים של סבתא דינה",
+    "occasion": "לכבוד יום הולדת 80 • הוצאת חמד 2013",
+    "totalPages": 35,
+    "totalRecipes": 53,
+    "totalEntries": 58
+  },
+  "tableOfContents": [
+    {
+      "id": "book-cover",
+      "title": "ספר המתכונים של סבתא דינה",
+      "section": "פתיחה והקדשה",
+      "pageNumber": 0,
+      "pageLabel": "כריכה",
+      "image": "pages/00-cover.jpg"
+    },
+    {
+      "id": "dedication",
+      "title": "מהמטבח באהבה (הקדשה)",
+      "section": "פתיחה והקדשה",
+      "pageNumber": 1,
+      "pageLabel": "פתיחה",
+      "image": "pages/01-page00.jpg"
+    },
+    {
+      "id": "ktzitzot-prasa",
+      "title": "קציצות פרסה",
+      "section": "מאכלי ראש השנה",
+      "pageNumber": 2,
+      "pageLabel": "עמוד 1",
+      "image": "pages/02-page01.jpg"
+    },
+    {
+      "id": "ktzitzot-tered",
+      "title": "קציצות תרד",
+      "section": "מאכלי ראש השנה",
+      "pageNumber": 2,
+      "pageLabel": "עמוד 1",
+      "image": "pages/02-page01.jpg"
+    },
+    {
+      "id": "lubia",
+      "title": "לוביה",
+      "section": "מאכלי ראש השנה",
+      "pageNumber": 3,
+      "pageLabel": "עמוד 2",
+      "image": "pages/03-page02.jpg"
+    },
+    {
+      "id": "sambusak",
+      "title": "סמבוסק",
+      "section": "מאכלי ראש השנה",
+      "pageNumber": 3,
+      "pageLabel": "עמוד 2",
+      "image": "pages/03-page02.jpg"
+    },
+    {
+      "id": "guno",
+      "title": "גונו (גומו)",
+      "section": "מאכלי ראש השנה",
+      "pageNumber": 3,
+      "pageLabel": "עמוד 2",
+      "image": "pages/03-page02.jpg"
+    },
+    {
+      "id": "roladot-basar",
+      "title": "רולדות בשר",
+      "section": "מאכלי יום כיפור",
+      "pageNumber": 4,
+      "pageLabel": "עמוד 3",
+      "image": "pages/04-page03.jpg"
+    },
+    {
+      "id": "marak-flikas",
+      "title": "מרק פליקאס",
+      "section": "מאכלי יום כיפור",
+      "pageNumber": 4,
+      "pageLabel": "עמוד 3",
+      "image": "pages/04-page03.jpg"
+    },
+    {
+      "id": "tip-shemen-adom",
+      "title": "טיפ: שמן אדום",
+      "section": "מאכלי יום כיפור",
+      "pageNumber": 4,
+      "pageLabel": "עמוד 3",
+      "image": "pages/04-page03.jpg"
+    },
+    {
+      "id": "ugat-yom-kippur",
+      "title": "עוגה של יום כיפור",
+      "section": "מאכלי יום כיפור",
+      "pageNumber": 5,
+      "pageLabel": "עמוד 4",
+      "image": "pages/05-page04.jpg"
+    },
+    {
+      "id": "yaprakes",
+      "title": "יאפרקס (עלי גפן ממולאים)",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 6,
+      "pageLabel": "עמוד 5",
+      "image": "pages/06-page05.jpg"
+    },
+    {
+      "id": "medyas-veggies",
+      "title": "מדייאס — חצאי ירקות ממולאים",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 7,
+      "pageLabel": "עמוד 6",
+      "image": "pages/07-page06.jpg"
+    },
+    {
+      "id": "kreplach",
+      "title": "קרפלך",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 8,
+      "pageLabel": "עמוד 7",
+      "image": "pages/08-page07.jpg"
+    },
+    {
+      "id": "kubbes-bulgur",
+      "title": "קובבס (מבורגול)",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 8,
+      "pageLabel": "עמוד 7",
+      "image": "pages/08-page07.jpg"
+    },
+    {
+      "id": "lachmazikes",
+      "title": "לחמזיקס",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 9,
+      "pageLabel": "עמוד 8",
+      "image": "pages/09-page08.jpg"
+    },
+    {
+      "id": "pargiyot-vekanafayim",
+      "title": "פרגיות וכנפיים בבצל",
+      "section": "מאכלי סוכות וחגים",
+      "pageNumber": 9,
+      "pageLabel": "עמוד 8",
+      "image": "pages/09-page08.jpg"
+    },
+    {
+      "id": "patata-hamud",
+      "title": "פטטה חמוד",
+      "section": "מאכלי פסח",
+      "pageNumber": 10,
+      "pageLabel": "עמוד 9",
+      "image": "pages/10-page09.jpg"
+    },
+    {
+      "id": "kubbes-pesach",
+      "title": "קובבס (ממצה לפסח)",
+      "section": "מאכלי פסח",
+      "pageNumber": 10,
+      "pageLabel": "עמוד 9",
+      "image": "pages/10-page09.jpg"
+    },
+    {
+      "id": "gefilte-fish",
+      "title": "גפילטע פיש",
+      "section": "מאכלי פסח",
+      "pageNumber": 11,
+      "pageLabel": "עמוד 10",
+      "image": "pages/11-page10.jpg"
+    },
+    {
+      "id": "charoset",
+      "title": "חרוסת",
+      "section": "מאכלי פסח",
+      "pageNumber": 12,
+      "pageLabel": "עמוד 11",
+      "image": "pages/12-page11.jpg"
+    },
+    {
+      "id": "pastelim-matzot",
+      "title": "פסטלים ממצות",
+      "section": "מאכלי פסח",
+      "pageNumber": 12,
+      "pageLabel": "עמוד 11",
+      "image": "pages/12-page11.jpg"
+    },
+    {
+      "id": "kneidlach",
+      "title": "קניידלך",
+      "section": "מאכלי פסח",
+      "pageNumber": 12,
+      "pageLabel": "עמוד 11",
+      "image": "pages/12-page11.jpg"
+    },
+    {
+      "id": "afuna-tria",
+      "title": "אפונה טריה ברוטב עגבניות",
+      "section": "מאכלי פסח",
+      "pageNumber": 13,
+      "pageLabel": "עמוד 12",
+      "image": "pages/13-page12.jpg"
+    },
+    {
+      "id": "ugat-shokolad-pesach",
+      "title": "עוגת שוקולד ואגוזים לפסח",
+      "section": "מאכלי פסח",
+      "pageNumber": 13,
+      "pageLabel": "עמוד 12",
+      "image": "pages/13-page12.jpg"
+    },
+    {
+      "id": "salata-kucha",
+      "title": "סלטה קוצ'ה",
+      "section": "מאכלי פסח",
+      "pageNumber": 14,
+      "pageLabel": "עמוד 13",
+      "image": "pages/14-page13.jpg"
+    },
+    {
+      "id": "chavita-batanur",
+      "title": "חביתה בתנור",
+      "section": "מאכלי שבועות",
+      "pageNumber": 15,
+      "pageLabel": "עמוד 14",
+      "image": "pages/15-page14.jpg"
+    },
+    {
+      "id": "ugat-gvina-perurim",
+      "title": "עוגת גבינה ופירורים",
+      "section": "מאכלי שבועות",
+      "pageNumber": 16,
+      "pageLabel": "עמוד 15",
+      "image": "pages/16-page15.jpg"
+    },
+    {
+      "id": "daysat-orez",
+      "title": "דייסת אורז",
+      "section": "מאכלי שבועות",
+      "pageNumber": 17,
+      "pageLabel": "עמוד 16",
+      "image": "pages/17-page16.jpg"
+    },
+    {
+      "id": "of-bechatzilim",
+      "title": "עוף בחצילים",
+      "section": "מנות עיקריות ודגים",
+      "pageNumber": 18,
+      "pageLabel": "עמוד 17א",
+      "image": "pages/18-page17a.jpg"
+    },
+    {
+      "id": "medyas-artichoke-celery",
+      "title": "מדייאס — תחתיות ארטישוק וסלרי",
+      "section": "מנות עיקריות ודגים",
+      "pageNumber": 18,
+      "pageLabel": "עמוד 17א",
+      "image": "pages/18-page17a.jpg"
+    },
+    {
+      "id": "ktzitzot-filet",
+      "title": "קציצות פילה",
+      "section": "מנות עיקריות ודגים",
+      "pageNumber": 19,
+      "pageLabel": "עמוד 17ב",
+      "image": "pages/19-page17b.jpg"
+    },
+    {
+      "id": "dag-halibut",
+      "title": "דג הליבוט",
+      "section": "מנות עיקריות ודגים",
+      "pageNumber": 19,
+      "pageLabel": "עמוד 17ב",
+      "image": "pages/19-page17b.jpg"
+    },
+    {
+      "id": "rotev-ktzitzot-filet",
+      "title": "רוטב לקציצות פילה",
+      "section": "מנות עיקריות ודגים",
+      "pageNumber": 20,
+      "pageLabel": "עמוד 18",
+      "image": "pages/20-page18.jpg"
+    },
+    {
+      "id": "batzek-alim-dina",
+      "title": "בצק עלים תוצרת סבתא דינה",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 21,
+      "pageLabel": "עמוד 19",
+      "image": "pages/21-page19.jpg"
+    },
+    {
+      "id": "miluy-gvina",
+      "title": "מילוי גבינה לבורקס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 22,
+      "pageLabel": "עמוד 20",
+      "image": "pages/22-page20.jpg"
+    },
+    {
+      "id": "miluy-tered",
+      "title": "מילוי תרד לבורקס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 22,
+      "pageLabel": "עמוד 20",
+      "image": "pages/22-page20.jpg"
+    },
+    {
+      "id": "miluy-tapuach-adama",
+      "title": "מילוי תפוח אדמה לבורקס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 22,
+      "pageLabel": "עמוד 20",
+      "image": "pages/22-page20.jpg"
+    },
+    {
+      "id": "burekas-batzek-parich",
+      "title": "בורקס מבצק פריך",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 23,
+      "pageLabel": "עמוד 21",
+      "image": "pages/23-page21.jpg"
+    },
+    {
+      "id": "miluy-chatzilim",
+      "title": "מילוי חצילים לבורקס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 23,
+      "pageLabel": "עמוד 21",
+      "image": "pages/23-page21.jpg"
+    },
+    {
+      "id": "mikra-burekas",
+      "title": "מקרא למיני בורקס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 23,
+      "pageLabel": "עמוד 21",
+      "image": "pages/23-page21.jpg"
+    },
+    {
+      "id": "biskochos",
+      "title": "ביסקוצ'וס",
+      "section": "בורקסים ומאפים",
+      "pageNumber": 24,
+      "pageLabel": "עמוד 22",
+      "image": "pages/24-page22.jpg"
+    },
+    {
+      "id": "avikas",
+      "title": "אביקס (שעועית לבנה עם בשר)",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 25,
+      "pageLabel": "עמוד 23",
+      "image": "pages/25-page23.jpg"
+    },
+    {
+      "id": "givetch",
+      "title": "גיבץ'",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 25,
+      "pageLabel": "עמוד 23",
+      "image": "pages/25-page23.jpg"
+    },
+    {
+      "id": "sofrito",
+      "title": "סופריטו",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 26,
+      "pageLabel": "עמוד 24",
+      "image": "pages/26-page24.jpg"
+    },
+    {
+      "id": "mujaddara",
+      "title": "מג'דרה",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 26,
+      "pageLabel": "עמוד 24",
+      "image": "pages/26-page24.jpg"
+    },
+    {
+      "id": "kugel",
+      "title": "קיגל",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 27,
+      "pageLabel": "עמוד 25",
+      "image": "pages/27-page25.jpg"
+    },
+    {
+      "id": "pilaf",
+      "title": "פילאו",
+      "section": "עוד מאכלים טעימים ואהובים",
+      "pageNumber": 27,
+      "pageLabel": "עמוד 25",
+      "image": "pages/27-page25.jpg"
+    },
+    {
+      "id": "kruvit-metugenet",
+      "title": "כרובית מטוגנת",
+      "section": "תוספות וחמוצים",
+      "pageNumber": 28,
+      "pageLabel": "עמוד 27",
+      "image": "pages/28-page27.jpg"
+    },
+    {
+      "id": "limon-ingardo",
+      "title": "לימון אינג'רדו (מוחמץ)",
+      "section": "תוספות וחמוצים",
+      "pageNumber": 28,
+      "pageLabel": "עמוד 27",
+      "image": "pages/28-page27.jpg"
+    },
+    {
+      "id": "yerakot-muchmatzim",
+      "title": "ירקות מוחמצים",
+      "section": "תוספות וחמוצים",
+      "pageNumber": 29,
+      "pageLabel": "עמוד 28",
+      "image": "pages/29-page28.jpg"
+    },
+    {
+      "id": "bamya",
+      "title": "במיה",
+      "section": "תוספות וחמוצים",
+      "pageNumber": 29,
+      "pageLabel": "עמוד 28",
+      "image": "pages/29-page28.jpg"
+    },
+    {
+      "id": "ugat-shmarim",
+      "title": "עוגת שמרים (ורוגלך)",
+      "section": "עוגות ועוגיות",
+      "pageNumber": 30,
+      "pageLabel": "עמוד 29",
+      "image": "pages/30-page29.jpg"
+    },
+    {
+      "id": "ugat-mishmishim",
+      "title": "עוגת משמשים ומוקצפת ביצים",
+      "section": "עוגות ועוגיות",
+      "pageNumber": 31,
+      "pageLabel": "עמוד 30",
+      "image": "pages/31-page30.jpg"
+    },
+    {
+      "id": "ugiyot-kfulot",
+      "title": "עוגיות כפולות (עוגיות ריבה)",
+      "section": "עוגות ועוגיות",
+      "pageNumber": 32,
+      "pageLabel": "עמוד 31",
+      "image": "pages/32-page31.jpg"
+    },
+    {
+      "id": "levivot-chanukah",
+      "title": "לביבות לחנוכה",
+      "section": "עוגות ועוגיות",
+      "pageNumber": 32,
+      "pageLabel": "עמוד 31",
+      "image": "pages/32-page31.jpg"
+    },
+    {
+      "id": "tznimim-peirot-yeveshim",
+      "title": "צנימים מפירות יבשים (ביסקוטי)",
+      "section": "עוגות ועוגיות",
+      "pageNumber": 33,
+      "pageLabel": "עמוד 32",
+      "image": "pages/33-page32.jpg"
+    },
+    {
+      "id": "book-end",
+      "title": "סיום הספר (הוצאת חמד 2013)",
+      "section": "סיום",
+      "pageNumber": 34,
+      "pageLabel": "סיום",
+      "image": "pages/34-end.jpg"
+    }
+  ]
+}
